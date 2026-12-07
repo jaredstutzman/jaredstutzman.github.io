@@ -1,37 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Jared's Website?</title>
-    <style>
-        #btn1 {
-            /* background-color: blue; */
-        }
-    </style>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jared Stutzman's projects, browser games, and coding experiments.">
+<title>Jared Stutzman · Projects &amp; Games</title>
+<link rel="stylesheet" href="site.css">
+<script src="dashboard.js" defer></script>
 </head>
-
 <body>
-    <div class="container">
-        <h1>Welcome</h1>
-        <p>Hello world.</p>
-
-        <button type="button" id="btn1" class="btn btn-primary">Click me</button>
-    </div>
-
-    <script>
-        // let h1 = document.querySelector('h1');
-        // setTimeout(() => h1.innerText = 'Hello World', 2000);
-        let btn1 = document.getElementById('btn1');
-        btn1.addEventListener('click', () => alert('Hello World!'));
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-        crossorigin="anonymous"></script>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top"><a class="brand" href="/">JS<span aria-hidden="true">_</span></a><nav aria-label="Main"><a href="#projects">Projects</a><a href="#dashboard">Dashboard</a><a href="https://github.com/jaredstutzman">GitHub ↗</a></nav></header>
+<main class="shell" id="main">
+<section class="hero" aria-labelledby="intro">
+<div><p class="eyebrow">Jared Stutzman / Project portfolio</p><h1 id="intro">Projects<br>&amp; games<span>.</span></h1><p class="lede">Play a browser game, watch an ant colony, or look through the code behind my projects.</p><a class="button primary" href="#projects">Explore projects ↓</a></div>
+<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 360 320" fill="none"><circle cx="180" cy="160" r="117"/><circle cx="180" cy="160" r="82"/><circle cx="180" cy="160" r="48"/><path d="M180 26v268M46 160h268M85 65l190 190M85 255 275 65"/><path class="signal" d="m63 204 53-56 42 26 58-65 48 28 32-39"/><circle class="dot" cx="216" cy="109" r="5"/><circle class="dot" cx="296" cy="98" r="5"/></svg><span>GAMES / CODE / EXPERIMENTS</span></div>
+</section>
+<section class="section" id="projects" aria-labelledby="projects-title"><p class="eyebrow">01 / Browse</p><h2 id="projects-title">Projects</h2><p class="muted">Open a demo or project overview, or go straight to the source.</p><div class="grid"><article class="card"><div class="card-top"><span>Browser game</span><span>01</span></div><h3>Rook Bot</h3><p>Play the browser edition of my Lua Rook project.</p><div class="actions"><a class="button primary" href="/rook-bot-html/" aria-label="See Rook Bot">See <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/jaredstutzman/Rook-Bot" aria-label="Rook Bot repository">Repository</a></div></article>
+<article class="card"><div class="card-top"><span>Browser game</span><span>02</span></div><h3>Hill Tanks</h3><p>Launch Hill Tanks right in your browser.</p><div class="actions"><a class="button primary" href="/hill-tanks-html/" aria-label="See Hill Tanks">See <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/jaredstutzman/hill-tanks-html" aria-label="Hill Tanks repository">Repository</a></div></article>
+<article class="card"><div class="card-top"><span>Simulation</span><span>03</span></div><h3>Ants</h3><p>See what happens when a colony of simulated ants gets to work.</p><div class="actions"><a class="button primary" href="/ants-html/" aria-label="See Ants">See <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/jaredstutzman/ants" aria-label="Ants repository">Repository</a></div></article>
+<article class="card"><div class="card-top"><span>Java · Forge</span><span>04</span></div><h3>Minecraft Mod</h3><p>A Minecraft Forge mod project for Minecraft 1.20.1.</p><div class="actions"><a class="button primary" href="#minecraft" aria-label="See Minecraft Mod">See <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/jaredstutzman/MineCraft-Mod" aria-label="Minecraft Mod repository">Repository</a></div></article>
+<article class="card"><div class="card-top"><span>Python · Django</span><span>05</span></div><h3>Django Tutorial</h3><p>A practice project for learning Django.</p><div class="actions"><a class="button primary" href="#django" aria-label="See Django Tutorial">See <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/jaredstutzman/lastDjangoTutorial" aria-label="Django Tutorial repository">Repository</a></div></article></div>
+<div class="notes"><details id="minecraft" open><summary>Minecraft Mod overview</summary><p>This repository uses Java, Gradle, and Forge 47.4.10 for Minecraft 1.20.1. It’s a source project, not a game you can launch in your browser.</p></details><details id="django" open><summary>Django Tutorial overview</summary><p>A Python learning project with a Django example under <code>django_test/</code>. There’s no hosted demo.</p></details></div></section>
+<section class="section" id="dashboard" aria-labelledby="dashboard-title"><p class="eyebrow">02 / Preview</p><h2 id="dashboard-title">Project dashboard</h2><p class="muted">A preview of how project activity could look. All figures below are fictional; no data is collected.</p><div class="dashboard"><div class="card-top"><span>Portfolio activity</span><span class="badge">Sample data</span></div><div id="metrics" class="metrics"></div><h3 id="chart-title">Weekly visits</h3><div id="chart" class="chart" role="group" aria-labelledby="chart-title"></div><noscript><p>Enable JavaScript to view the sample chart.</p></noscript></div></section>
+</main>
+<footer class="shell footer"><span>Jared Stutzman</span><a href="https://github.com/jaredstutzman">GitHub profile ↗</a></footer>
 </body>
-
 </html>
